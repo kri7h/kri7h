@@ -20,13 +20,15 @@ B.Tech student in Pune, learning in public. Currently building with **Python** a
 ![MongoDB](https://img.shields.io/badge/MongoDB-0b0d0c?style=for-the-badge&logo=mongodb&logoColor=d4ff1f)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0b0d0c?style=for-the-badge&logo=tailwindcss&logoColor=d4ff1f)
 
-## ▪ Projects
+## ▪ Up close
 
-| Project | What it is |
-|---|---|
-| [**snapfeed**](https://github.com/kri7h/snapfeed) | Full-stack social media app (React, Node.js, Express, MongoDB) with JWT authentication and ImageKit uploads |
-| [**echoflow**](https://github.com/kri7h/echoflow) | Full-stack music streaming web app (React, Tailwind, Node, Express, MongoDB) with song search, audio player and playlists |
+<table>
+<tr>
+<td><a href="https://github.com/kri7h/snapfeed"><img src="card-snapfeed.svg" alt="snapfeed" width="480"/></a></td>
+<td><a href="https://github.com/kri7h/echoflow"><img src="card-echoflow.svg" alt="echoflow" width="480"/></a></td>
+</tr>
+</table>
 
-## ▪ Stats
+## ▪ Expedition log
 
-<img src="https://github-readme-stats.vercel.app/api?username=kri7h&show_icons=true&theme=dark&bg_color=0b0d0c&title_color=d4ff1f&icon_color=d4ff1f&hide_border=true" alt="GitHub stats"/>
+<img src="expedition.svg" alt="Contribution log, last 26 weeks" width="100%"/>
